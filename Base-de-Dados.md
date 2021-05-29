@@ -1,0 +1,1 @@
+Pasta Contendo os Dados Transacionais em arquivo CSV
